@@ -9,7 +9,10 @@
 An end-to-end Machine Learning web application designed to identify fraudulent financial transactions. This project processes a large-scale synthetic dataset of mobile money transactions, handles extreme class imbalance, and utilizes a Scikit-Learn `LogisticRegression` pipeline to predict potential fraud with high accuracy. The user-friendly interface is deployed using Streamlit.
 
 ## 📸 Application Preview
-![App Screenshot](Screenshot%202026-06-14%20165558.jpg)
+
+| Standard Transaction | Fraud Detected |
+| :---: | :---: |
+| <img src="app_screenshot_1.jpg" alt="Standard Transaction" width="100%"> | <img src="app_screenshot_2.jpg" alt="Fraud Detection" width="100%"> |
 
 ## 📊 Dataset Information
 Due to GitHub's file size limits, the 457 MB training dataset (`AIML Dataset.csv`) is not hosted in this repository. The data is sourced from the popular **PaySim Synthetic Financial Dataset** on Kaggle.
